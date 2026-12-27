@@ -64,5 +64,9 @@ new_sqlite_classes = ["MailHub"]
 #password = ""				# Admin password; used on init if the admin user does not exist
 #jwt_secret = ""			# JWT secret; any random string
 
+domain = ["sucsup.ccwu.cc"]
+admin = "admin@sucsup.ccwu.cc"
+jwt_secret = "jwttest"  # 确保与你要访问的 init URL 中的密钥完全一致
+
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
