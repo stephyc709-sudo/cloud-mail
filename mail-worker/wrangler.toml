@@ -6,6 +6,15 @@ keep_vars = true
 [observability]
 enabled = true
 
+[[d1_databases]]
+binding = "db"
+database_name = "cloud-mail-db"
+database_id = "a0a3dff3-b422-45e1-af76-bce44696206f"
+
+[[kv_namespaces]]
+binding = "kv"
+id = "b35ca5a75e4e41e6862422bc3506dd28"
+
 #[[d1_databases]]
 #binding = "db"			# D1 binding name; do not change
 #database_name = ""		# D1 database name
