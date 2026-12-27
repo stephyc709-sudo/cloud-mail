@@ -54,6 +54,13 @@ class_name = "MailHub"
 tag = "v1"
 new_sqlite_classes = ["MailHub"]
 
+[vars]
+domain = ["sucsup.ccwu.cc"]
+admin = "admin@sucsup.ccwu.cc"
+jwt_secret = "jwttest"
+# password = "你想设置的管理员密码"  # 可选；不填就之后去 /login 注册
+
+
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
  
